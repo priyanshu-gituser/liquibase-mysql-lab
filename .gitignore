@@ -1,0 +1,5 @@
+# Never commit real DB credentials
+liquibase.properties
+
+# Never commit downloaded JDBC driver binaries
+drivers/*.jar

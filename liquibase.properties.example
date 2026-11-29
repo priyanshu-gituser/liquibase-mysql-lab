@@ -1,0 +1,6 @@
+changeLogFile=db/db.changelog-master.yaml
+url=jdbc:mysql://localhost:3306/shopdb
+username=root
+password=Mysql@2003
+driver=com.mysql.cj.jdbc.Driver
+classpath=drivers/mysql-connector-j-9.x.x.jar
